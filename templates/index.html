@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora RPC</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="calculator">
+        <div class="title">Calculadora RPC</div>
+        
+        <div class="display">
+            <div class="display-expression" id="expression"></div>
+            <div class="display-result" id="result">0</div>
+        </div>
+        
+        <div class="buttons">
+            <button class="btn-function" onclick="limparTudo()">AC</button>
+            <button class="btn-function" onclick="limpar()">C</button>
+            <button class="btn-function" onclick="apagarUltimo()">⌫</button>
+            <button class="btn-operator" id="btn-multiply" onclick="setOperacao('multiplicar', '×')">×</button>
+            
+            <button class="btn-number" onclick="adicionarNumero('7')">7</button>
+            <button class="btn-number" onclick="adicionarNumero('8')">8</button>
+            <button class="btn-number" onclick="adicionarNumero('9')">9</button>
+            <button class="btn-operator" id="btn-subtract" onclick="setOperacao('subtrair', '−')">−</button>
+            
+            <button class="btn-number" onclick="adicionarNumero('4')">4</button>
+            <button class="btn-number" onclick="adicionarNumero('5')">5</button>
+            <button class="btn-number" onclick="adicionarNumero('6')">6</button>
+            <button class="btn-operator" id="btn-add" onclick="setOperacao('somar', '+')">+</button>
+            
+            <button class="btn-number" onclick="adicionarNumero('1')">1</button>
+            <button class="btn-number" onclick="adicionarNumero('2')">2</button>
+            <button class="btn-number" onclick="adicionarNumero('3')">3</button>
+            <button class="btn-equal" onclick="calcular()">=</button>
+            
+            <button class="btn-number btn-zero" onclick="adicionarNumero('0')">0</button>
+            <button class="btn-dot" onclick="adicionarPonto()">.</button>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

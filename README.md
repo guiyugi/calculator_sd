@@ -51,3 +51,7 @@ http://localhost:5000
 - Python XML-RPC
 - Flask
 - HTML/CSS/JavaScript
+
+## Disciplina
+
+Projeto desenvolvido para a disciplina de Sistemas Distribuídos do curso de Ciência da Computação UESPI - Parnaíba.
